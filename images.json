@@ -1,0 +1,118 @@
+{
+  "generation": {
+    "total": 6,
+    "regenerated": 0,
+    "note": "6 張 AI 插畫皆一次生成成功、未重出；另 4 張為原頁沿用之真實照片（P-01～P-04），本人臉一律用真實照片，未生成任何本人人像。提示詞為依原始生成呼叫整理的重現版（原呼叫逐字未另存檔）；風格、構圖、限制條件一致。",
+    "real_photos": 4
+  },
+  "images": [
+    {
+      "id": "IMG-001",
+      "file": "images/IMG-001.webp",
+      "type": "AI 生成插畫",
+      "section": "開場主視覺背景",
+      "desc_zh": "空舞台：聚光燈下的首席椅與指揮台，深藍與金色。",
+      "prompt_en": "Cinematic wide illustration of an empty concert hall stage at night, a single spotlight on the concertmaster's chair with a violin resting on it, a conductor's podium with a baton in the soft background, deep navy and warm gold palette, velvet burgundy curtains, no people, no text, no letters, no watermark.",
+      "ratio": "2:1",
+      "size_px": "1600x800",
+      "size_kb": 59,
+      "regenerated": 0
+    },
+    {
+      "id": "IMG-002",
+      "file": "images/IMG-002.webp",
+      "type": "AI 生成插畫",
+      "section": "排練室・兒少室內樂",
+      "desc_zh": "孩子們室內樂排練，只見背影，不露臉。",
+      "prompt_en": "Warm painterly illustration of a children's string chamber orchestra rehearsal in a sunlit rehearsal room, young violin and viola players seen only from behind, music stands and sheet music, a teacher's empty chair in front, no visible faces, no text, no letters, no watermark.",
+      "ratio": "3:2",
+      "size_px": "1200x800",
+      "size_kb": 90,
+      "regenerated": 0
+    },
+    {
+      "id": "IMG-003",
+      "file": "images/IMG-003.webp",
+      "type": "AI 生成插畫",
+      "section": "博士論文・東方元素",
+      "desc_zh": "中提琴與琵琶、古箏、笛簫並置，水墨陰陽意象。",
+      "prompt_en": "Elegant ink-wash style illustration of a viola lying beside a Chinese pipa, a guzheng and a bamboo dizi and xiao flute, subtle yin-yang ink swirl in the background, rice paper texture, navy and ink black with touches of gold, no people, no text, no letters, no watermark.",
+      "ratio": "3:2",
+      "size_px": "1200x800",
+      "size_kb": 86,
+      "regenerated": 0
+    },
+    {
+      "id": "IMG-004",
+      "file": "images/IMG-004.webp",
+      "type": "AI 生成插畫",
+      "section": "路線時間軸・亞利桑那",
+      "desc_zh": "亞利桑那沙漠夕照，仙人掌旁放著琴盒。",
+      "prompt_en": "Atmospheric illustration of the Arizona Sonoran desert at sunset, saguaro cacti silhouettes, a violin case resting on a rock in the foreground, warm orange sky fading to navy, no people, no text, no letters, no watermark.",
+      "ratio": "3:2",
+      "size_px": "1200x800",
+      "size_kb": 68,
+      "regenerated": 0
+    },
+    {
+      "id": "IMG-005",
+      "file": "images/IMG-005.webp",
+      "type": "AI 生成插畫",
+      "section": "願景區背景",
+      "desc_zh": "指揮棒放在空白總譜上，暗色調。",
+      "prompt_en": "Moody close-up illustration of a conductor's baton resting on an open blank orchestral full score, dim warm lamp light, dark navy shadows, shallow depth of field, no people, no text, no readable notation, no letters, no watermark.",
+      "ratio": "3:2",
+      "size_px": "1200x800",
+      "size_kb": 47,
+      "regenerated": 0
+    },
+    {
+      "id": "IMG-006",
+      "file": "images/IMG-006.webp",
+      "type": "AI 生成插畫",
+      "section": "城市舞台・古蹟演出",
+      "desc_zh": "台南孔廟前的戶外弦樂音樂會，傍晚燈光。",
+      "prompt_en": "Warm illustration of an outdoor string orchestra concert in front of a traditional Taiwanese Confucius temple courtyard with red walls and swallow-tail roof at dusk, string players seen from a distance, audience on folding chairs, lanterns, no recognizable faces, no text, no letters, no watermark.",
+      "ratio": "3:2",
+      "size_px": "1200x800",
+      "size_kb": 106,
+      "regenerated": 0
+    },
+    {
+      "id": "P-01",
+      "file": "images/P-01.webp",
+      "type": "真實照片",
+      "section": "開場形象照（去背）",
+      "source": "原頁 portrait.png",
+      "size_px": "373x625",
+      "size_kb": 23
+    },
+    {
+      "id": "P-02",
+      "file": "images/P-02.webp",
+      "type": "真實照片",
+      "section": "Credo 區・拉琴照",
+      "source": "原頁照片 playing",
+      "size_px": "820x808",
+      "size_kb": 26
+    },
+    {
+      "id": "P-03",
+      "file": "images/P-03.webp",
+      "type": "真實照片",
+      "section": "排練室區・中信畢業典禮演出合影",
+      "source": "原頁 ctbc-concert.jpg",
+      "size_px": "900x493",
+      "size_kb": 34
+    },
+    {
+      "id": "P-04",
+      "file": "images/P-04.webp",
+      "type": "真實照片",
+      "section": "成績單區・賽後與學生合影",
+      "source": "原頁 students-award.jpg",
+      "size_px": "880x542",
+      "size_kb": 22
+    }
+  ]
+}

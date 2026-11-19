@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>楊尚儒｜從首席的椅子，走向指揮台．小提琴・中提琴 D.M.A.</title>
+<meta name="description" content="楊尚儒 Shang-Ju Yang, D.M.A.｜美國亞利桑那大學音樂藝術博士、藝曲愛樂管弦樂團首席（2012–2019）、中信金融管理學院專任助理教授。在台南帶弦樂團、教小提琴與中提琴，下一步是成立自己的樂團、走上指揮台。">
+<meta property="og:title" content="楊尚儒｜從首席的椅子，走向指揮台">
+<meta property="og:description" content="小提琴・中提琴演奏者、弦樂團訓練者。坐過美國與台灣樂團的首席位置，現在想把整支樂團當作一件作品來寫。">
+<meta property="og:image" content="images/IMG-001.webp">
+<style>
+:root{
+  --navy:#0e1524; --navy2:#152038; --navy3:#1c2a48;
+  --wine:#7d2232; --wine2:#a33545;
+  --gold:#d9a84e; --gold2:#f0c977;
+  --cream:#f4ecdc; --cream2:#d9cfbd; --muted:#a9b0c2;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;
+  --sans:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--navy);color:var(--cream);font-size:19px;line-height:1.85;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--gold2)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.nw{white-space:nowrap}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.3;text-wrap:balance;word-break:keep-all}
+p,li{text-wrap:pretty}
+.eyebrow{font-size:15px;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;font-weight:600}
+.sec{padding:110px 0;position:relative}
+.sec h2{font-size:44px;margin:12px 0 22px}
+.lede{font-size:21px;color:var(--cream2);max-width:760px}
+.gold{color:var(--gold2)}
+
+/* 五線譜進度條 */
+.staff{position:fixed;top:0;left:0;right:0;height:22px;z-index:60;pointer-events:none;background:linear-gradient(var(--navy),rgba(14,21,36,.0))}
+.staff i{position:absolute;left:0;right:0;height:1px;background:rgba(217,168,78,.28)}
+.staff i:nth-child(1){top:3px}.staff i:nth-child(2){top:7px}.staff i:nth-child(3){top:11px}.staff i:nth-child(4){top:15px}.staff i:nth-child(5){top:19px}
+.staff b{position:absolute;top:3px;left:0;height:17px;width:0;border-right:2px solid var(--gold2);background:linear-gradient(90deg,rgba(217,168,78,0),rgba(217,168,78,.18))}
+.staff em{position:absolute;top:4px;width:15px;height:11px;border-radius:50%;background:var(--gold2);transform:translateX(-7px) rotate(-20deg);left:0}
+
+/* nav */
+nav.top{position:sticky;top:0;z-index:50;background:rgba(14,21,36,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(217,168,78,.18)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;padding-top:6px}
+nav.top .brand{font-family:var(--serif);font-size:21px;color:var(--cream);text-decoration:none;font-weight:700}
+nav.top .brand small{font-family:var(--sans);font-size:14px;color:var(--gold);margin-left:10px;letter-spacing:.1em}
+nav.top ul{display:flex;gap:22px;list-style:none}
+nav.top ul a{color:var(--cream2);text-decoration:none;font-size:16px}
+nav.top ul a:hover{color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-size:18px;font-weight:700;text-decoration:none;transition:transform .2s, background .2s}
+.btn.solid{background:var(--gold);color:#1a1206}
+.btn.solid:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn.line{border:1.5px solid rgba(244,236,220,.45);color:var(--cream)}
+.btn.line:hover{border-color:var(--gold2);color:var(--gold2)}
+nav.top .btn{padding:9px 18px;font-size:16px}
+
+/* hero */
+.hero{position:relative;min-height:calc(100vh - 64px);display:flex;align-items:center;overflow:hidden;padding:60px 0 80px}
+.hero .bg{position:absolute;inset:0;background:url(images/IMG-001.webp) center/cover no-repeat;opacity:.38;filter:saturate(1.05)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 70% 40%,rgba(14,21,36,.1),rgba(14,21,36,.85) 70%),linear-gradient(180deg,rgba(14,21,36,.2),var(--navy) 96%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;width:100%}
+.hero h1{font-size:70px;margin:18px 0 18px;letter-spacing:.02em}
+.hero h1 .l2{color:var(--gold2)}
+.hero .name{font-family:var(--serif);font-size:30px;margin-bottom:6px}
+.hero .name span{font-family:var(--sans);font-size:17px;color:var(--muted);margin-left:12px;letter-spacing:.06em}
+.hero p.lede{margin:16px 0 30px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.portrait{position:relative;justify-self:center;width:min(380px,100%)}
+.portrait .spot{position:absolute;left:50%;top:6%;width:120%;aspect-ratio:1;transform:translateX(-50%);background:radial-gradient(circle,rgba(240,201,119,.38),rgba(240,201,119,0) 62%)}
+.portrait img{position:relative;width:100%;height:auto;filter:drop-shadow(0 26px 40px rgba(0,0,0,.55))}
+.portrait .tag{position:absolute;right:-6px;bottom:12%;background:var(--wine);color:var(--cream);font-size:15px;padding:8px 14px;border-radius:6px;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:46px;border-top:1px solid rgba(217,168,78,.3)}
+.stats div{padding:18px 16px 0 0}
+.stats b{display:block;font-family:var(--serif);font-size:38px;color:var(--gold2);line-height:1.2}
+.stats div>span{font-size:15px;color:var(--cream2);line-height:1.5;display:block}
+
+/* seating chart */
+.seat-sec{background:linear-gradient(180deg,var(--navy),var(--navy2))}
+.seat-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:start;margin-top:34px}
+.chart{background:radial-gradient(ellipse at 50% 100%,rgba(217,168,78,.14),rgba(21,32,56,.6) 70%);border:1px solid rgba(217,168,78,.22);border-radius:20px;padding:18px}
+.chart svg{width:100%;height:auto;display:block}
+.chart .seat{fill:#33415f}
+.chart .seat.v1{fill:#46557a}
+.chart .lbl{font-size:15px;fill:var(--muted);font-family:var(--sans)}
+.chart .stop circle.ring{fill:none;stroke:var(--gold);stroke-width:2;opacity:.5}
+.chart .stop circle.dot{fill:var(--gold)}
+.chart .stop text{font-size:17px;font-weight:700;fill:#1a1206;font-family:var(--sans)}
+.chart .stop{cursor:pointer}
+.chart .stop.on circle.ring{opacity:1;stroke-width:3;animation:pulse 1.8s infinite}
+.chart .stop.on circle.dot{fill:var(--gold2)}
+@keyframes pulse{0%{r:20}70%{r:30;opacity:0}100%{r:30;opacity:0}}
+.chart path.route{fill:none;stroke:var(--gold);stroke-width:2.5;stroke-dasharray:7 8;opacity:.75}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+.tabs button{background:var(--navy3);border:1px solid rgba(217,168,78,.25);color:var(--cream2);font-size:16px;padding:10px 6px;border-radius:10px;cursor:pointer;font-family:var(--sans);line-height:1.35}
+.tabs button.on{background:var(--gold);color:#1a1206;border-color:var(--gold);font-weight:700}
+.panel{background:var(--navy3);border-left:4px solid var(--gold);border-radius:14px;padding:28px 28px 26px;min-height:360px}
+.panel .yr{font-family:var(--serif);font-size:40px;color:var(--gold2);line-height:1.1}
+.panel h3{font-size:27px;margin:10px 0 4px}
+.panel h3 small.en{display:block;font-family:Georgia,serif;font-style:italic;font-size:18px;color:var(--gold);font-weight:400;margin-top:2px}
+.panel .where{color:var(--muted);font-size:16px;margin-bottom:14px}
+.panel p{font-size:18px;color:var(--cream2)}
+.panel[hidden]{display:none}
+
+/* journey */
+.journey{background:var(--navy2)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.figure{border-radius:18px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45);position:relative}
+.figure figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 18px 12px;font-size:15px;color:var(--cream2);background:linear-gradient(transparent,rgba(0,0,0,.7))}
+.tl{list-style:none;margin-top:26px;border-left:2px solid rgba(217,168,78,.35);padding-left:26px}
+.tl li{position:relative;margin-bottom:24px}
+.tl li::before{content:"";position:absolute;left:-34px;top:9px;width:14px;height:14px;border-radius:50%;background:var(--navy2);border:3px solid var(--gold)}
+.tl b{font-family:var(--serif);color:var(--gold2);font-size:21px;display:block}
+.tl span{color:var(--cream2);font-size:18px}
+
+/* thesis */
+.thesis{background:linear-gradient(180deg,var(--navy2),#101a2e)}
+.thesis .title-card{background:var(--cream);color:#1b1a20;border-radius:6px;padding:32px 34px;box-shadow:0 26px 50px rgba(0,0,0,.45);position:relative;margin-top:30px}
+.thesis .title-card::before{content:"";position:absolute;inset:10px;border:1px solid #b8a985;pointer-events:none}
+.thesis .title-card .en{font-family:Georgia,"Times New Roman",serif;font-size:22px;line-height:1.5;font-style:italic;color:#2a2633}
+.thesis .title-card .meta{margin-top:14px;font-size:16px;color:#5d5768;line-height:1.7}
+.toc{margin-top:28px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.toc div{background:rgba(244,236,220,.05);border:1px solid rgba(217,168,78,.22);border-radius:12px;padding:14px 16px}
+.toc div b{display:block;font-family:var(--serif);color:var(--gold2);font-size:19px}
+.toc div span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+details.more{margin-top:20px;background:rgba(244,236,220,.04);border-radius:12px;border:1px solid rgba(217,168,78,.2)}
+details.more summary{cursor:pointer;padding:14px 18px;font-weight:700;color:var(--gold2);font-size:18px}
+details.more div{padding:0 18px 16px;color:var(--cream2);font-size:17px}
+
+/* rehearsal room */
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.room{background:var(--navy2);border:1px solid rgba(217,168,78,.18);border-radius:16px;padding:24px 22px;position:relative;overflow:hidden}
+.room .k{font-size:14px;color:var(--gold);letter-spacing:.14em}
+.room h3{font-size:22px;margin:6px 0 8px}
+.room p{font-size:17px;color:var(--cream2);line-height:1.7}
+.room.big{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:0}
+.room.big img{height:100%;width:100%;object-fit:cover;min-height:240px}
+.room.big .tx{padding:24px 22px 22px 0}
+.photo-row{display:grid;grid-template-columns:1.3fr 1fr;gap:18px;margin-top:18px}
+.photo-row .figure img{width:100%;height:340px;object-fit:cover}
+
+/* city stage */
+.city{background:#101a2e}
+.city .figure img{width:100%;height:auto}
+.gig{display:flex;gap:16px;align-items:baseline;border-bottom:1px dashed rgba(217,168,78,.25);padding:14px 0}
+.gig b{font-family:var(--serif);color:var(--gold2);font-size:20px;min-width:118px}
+.gig span{font-size:18px;color:var(--cream2)}
+.note{font-size:15px;color:var(--muted);margin-top:14px}
+
+/* students */
+.students{background:linear-gradient(180deg,#101a2e,var(--navy))}
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+.award{background:var(--navy2);border-radius:14px;padding:18px 18px 16px;border-top:4px solid var(--wine2)}
+.award.top{border-top-color:var(--gold)}
+.award .y{font-family:var(--serif);font-size:26px;color:var(--gold2)}
+.award .who{font-size:15px;color:var(--muted);margin-top:2px}
+.award .what{word-break:keep-all;font-size:17px;margin:8px 0 6px;line-height:1.55}
+.award .res{display:inline-block;font-weight:700;font-size:17px;background:rgba(217,168,78,.15);color:var(--gold2);padding:2px 10px;border-radius:6px}
+.students .split{margin-top:46px}
+.counter-line{display:flex;gap:28px;flex-wrap:wrap;margin-top:18px}
+.counter-line div b{font-family:var(--serif);font-size:46px;color:var(--gold2);display:block;line-height:1.1}
+.counter-line div>span{font-size:16px;color:var(--cream2)}
+
+/* credo */
+.credo{background:var(--wine);background:linear-gradient(135deg,#5f1826,#7d2232 60%,#5a1522)}
+.credo .split{grid-template-columns:.8fr 1.2fr}
+.credo .figure img{width:100%;height:auto}
+blockquote.big{font-family:var(--serif);font-size:38px;line-height:1.5;color:var(--cream);text-wrap:balance}
+blockquote.big::before{content:"「";color:var(--gold2)}
+blockquote.big::after{content:"」";color:var(--gold2)}
+.credo cite{display:block;margin-top:14px;font-style:normal;color:#f0d7b0;font-size:16px}
+.small-q{margin-top:28px;display:grid;gap:14px}
+.small-q p{background:rgba(0,0,0,.18);border-radius:12px;padding:16px 20px;font-size:18px;color:#f6e6cf}
+
+/* lineage */
+.lineage{background:var(--navy)}
+.tree{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.tree span{border:1px solid rgba(217,168,78,.35);border-radius:999px;padding:10px 20px;font-size:18px;color:var(--cream)}
+.tree span.key{background:var(--gold);color:#1a1206;font-weight:700;border-color:var(--gold)}
+.tree-note{font-size:16px;color:var(--muted);margin-top:16px}
+
+/* services */
+.services{background:var(--navy2)}
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:32px}
+.svc>div{background:var(--navy3);border-radius:16px;padding:26px 26px 22px;border:1px solid rgba(217,168,78,.18)}
+.svc .no{font-family:var(--serif);color:var(--gold);font-size:17px;letter-spacing:.12em}
+.svc h3{font-size:25px;margin:4px 0 10px}
+.svc p{font-size:18px;color:var(--cream2)}
+
+/* vision */
+.vision{position:relative;overflow:hidden;background:#0b1120}
+.vision .bg{position:absolute;inset:0;background:url(images/IMG-005.webp) center/cover;opacity:.3}
+.vision::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b1120 30%,rgba(11,17,32,.55))}
+.vision .wrap{position:relative;z-index:2}
+.vision h2{font-size:52px;max-width:760px}
+.vision p{max-width:680px;color:var(--cream2);margin-top:14px}
+.vq{margin-top:26px;max-width:720px;border-left:3px solid var(--gold);padding:6px 0 6px 22px}
+.vq p{font-family:var(--serif);font-size:22px;color:var(--cream);margin:6px 0}
+.vq cite{font-style:normal;font-size:15px;color:var(--muted)}
+.blank-prog{margin-top:36px;max-width:640px;background:var(--cream);color:#1b1a20;border-radius:6px;padding:26px 30px}
+.blank-prog h3{font-size:24px;color:var(--wine);margin-bottom:10px}
+.blank-prog li{list-style:none;border-bottom:1px dotted #9c8f74;padding:8px 0;font-size:18px;display:flex;justify-content:space-between;gap:10px}
+.blank-prog li em{color:#8a7f6a;font-style:normal}
+
+/* coda */
+.coda{background:linear-gradient(180deg,var(--navy),#0a0f1b);text-align:left}
+.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.contact div{background:var(--navy2);border-radius:14px;padding:20px 22px;border:1px solid rgba(217,168,78,.2)}
+.contact b{display:block;color:var(--gold);font-size:15px;letter-spacing:.14em}
+.contact span{font-size:19px}
+footer{background:#080c16;padding:46px 0 60px;color:var(--muted);font-size:16px;line-height:1.8}
+footer h2{font-size:20px;color:var(--cream2);margin-bottom:8px}
+footer a{color:var(--cream2)}
+footer .cols{display:grid;grid-template-columns:2fr 1fr;gap:30px}
+.to-top{position:fixed;right:18px;bottom:18px;z-index:40;background:var(--gold);color:#1a1206;border:none;border-radius:999px;padding:12px 18px;font-size:16px;font-weight:700;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* reveal (JS 才啟動；沒 JS 一律看得見) */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){.js .rv{opacity:1;transform:none;transition:none}.chart .stop.on circle.ring{animation:none}html{scroll-behavior:auto}}
+
+/* responsive */
+@media (max-width:1020px){
+  nav.top ul{display:none}
+  .hero .wrap,.seat-grid,.split,.credo .split{grid-template-columns:1fr}
+  .hero h1{font-size:54px}
+  .portrait{width:min(300px,80%);order:-1}
+  .rooms{grid-template-columns:1fr 1fr}
+  .room.big{grid-column:span 2}
+  .board{grid-template-columns:repeat(2,1fr)}
+  .toc{grid-template-columns:repeat(2,1fr)}
+  .panel{min-height:0}
+}
+@media (max-width:640px){
+  body{font-size:18px}
+  .wrap{padding:0 20px}
+  .sec{padding:76px 0}
+  .sec h2{font-size:33px}
+  .hero{padding:30px 0 60px}
+  .hero h1{font-size:42px}
+  .portrait{width:210px}
+  .eyebrow{letter-spacing:.12em;font-size:14px}
+  .chart .lbl{display:none}
+  .hero .name{font-size:25px}
+  .hero .name span{display:block;margin-left:0}
+  .stats{grid-template-columns:1fr 1fr}
+  .stats b{font-size:32px}
+  .tabs{grid-template-columns:1fr 1fr}
+  .rooms,.board,.svc,.contact,.toc,.photo-row{grid-template-columns:1fr}
+  .room.big{grid-column:auto;grid-template-columns:1fr}
+  .room.big .tx{padding:0 20px 22px}
+  .photo-row .figure img{height:260px}
+  blockquote.big{font-size:28px}
+  .vision h2{font-size:36px}
+  .gig{flex-direction:column;gap:2px}
+  footer .cols{grid-template-columns:1fr}
+  .lede{font-size:19px}
+  nav.top .brand small{display:none}
+}
+</style>
+</head>
+<body>
+<div class="staff" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b id="stBar"></b><em id="stNote"></em></div>
+
+<nav class="top" aria-label="主選單">
+  <div class="wrap">
+    <a class="brand" href="#top">楊尚儒<small>Shang-Ju Yang, D.M.A.</small></a>
+    <ul>
+      <li><a href="#seat">座位圖</a></li>
+      <li><a href="#thesis">博士論文</a></li>
+      <li><a href="#room">排練室</a></li>
+      <li><a href="#students">學生</a></li>
+      <li><a href="#vision">願景</a></li>
+    </ul>
+    <a class="btn solid" href="#coda">邀約洽談</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="bg" role="img" aria-label="插畫：空無一人的音樂廳舞台，聚光燈照在首席座位與指揮台上"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Violin ・ Viola ・ <span class="nw">String Orchestra</span></div>
+      <h1><span class="nw">從首席的椅子，</span><br><span class="l2 nw">走向指揮台。</span></h1>
+      <div class="name">楊尚儒<span>Shang-Ju Yang, D.M.A.</span></div>
+      <p class="lede">美國亞利桑那大學音樂藝術博士。<br>坐過美國與台灣樂團最前面的那張椅子，<br>回到台南後，把力氣全花在排練室，<br>帶孩子從第一次合奏練起。<br>下一步：<span class="gold">成立自己的樂團，拿起指揮棒。</span></p>
+      <div class="ctas">
+        <a class="btn solid" href="#coda">談談你想成立的樂團 →</a>
+        <a class="btn line" href="#seat">看他走過的座位</a>
+      </div>
+      <div class="stats">
+        <div><b><span data-count="2013">2013</span></b><span>亞利桑那大學<br>音樂藝術博士</span></div>
+        <div><b><span data-count="7">7</span> 年</b><span>藝曲愛樂管弦樂團<br>首席 2012–2019</span></div>
+        <div><b><span data-count="8">8</span> 位</b><span>一路教過他的<br>師承名單</span></div>
+        <div><b><span data-count="2020">2020</span>–</b><span>博森兒童少年<br>室內樂團</span></div>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="spot"></div>
+      <img src="images/P-01.webp" width="373" height="625" alt="楊尚儒本人正式形象照，穿深藍色西裝微笑">
+      <div class="tag">小提琴・中提琴</div>
+    </div>
+  </div>
+</header>
+
+<section class="sec seat-sec" id="seat">
+  <div class="wrap">
+    <div class="eyebrow rv">The Seating Chart</div>
+    <h2 class="rv">一張樂團座位圖，<br class="m"><span class="nw">就是他的履歷。</span></h2>
+    <p class="lede rv">樂團裡每張椅子都有它的責任。點下面的四個位置，看他在每張椅子上學到什麼。</p>
+    <div class="seat-grid">
+      <div class="chart rv">
+        <svg id="seatSvg" viewBox="0 0 800 446" role="img" aria-label="管弦樂團座位圖，標出協理首席、首席、排練室教學位置與指揮台四個位置">
+          <g id="seats"></g>
+          <text class="lbl" x="30" y="318">第一小提琴</text>
+          <text class="lbl" x="640" y="372">中提琴／大提琴</text>
+          <text class="lbl" x="360" y="40">管樂與打擊</text>
+          <path class="route" d="M290,335 L264,374 Q225,418 172,418 Q300,446 400,392"/>
+          <rect x="370" y="372" width="60" height="38" rx="6" fill="#5b2330" stroke="#d9a84e" stroke-width="1.5"/>
+          <g class="stop" data-s="0" tabindex="0" role="button" aria-label="位置一：協理首席"><circle class="ring" cx="290" cy="335" r="20"/><circle class="dot" cx="290" cy="335" r="15"/><text x="284" y="341">1</text></g>
+          <g class="stop" data-s="1" tabindex="0" role="button" aria-label="位置二：首席"><circle class="ring" cx="264" cy="374" r="20"/><circle class="dot" cx="264" cy="374" r="15"/><text x="258" y="380">2</text></g>
+          <g class="stop" data-s="2" tabindex="0" role="button" aria-label="位置三：排練室的老師位"><circle class="ring" cx="172" cy="412" r="20"/><circle class="dot" cx="172" cy="412" r="15"/><text x="166" y="418">3</text></g>
+          <g class="stop" data-s="3" tabindex="0" role="button" aria-label="位置四：指揮台"><circle class="ring" cx="400" cy="392" r="20"/><circle class="dot" cx="400" cy="392" r="15"/><text x="394" y="398">4</text></g>
+        </svg>
+        <div class="tabs" role="tablist">
+          <button class="on" data-s="0" role="tab">① 協理首席</button>
+          <button data-s="1" role="tab">② 首席</button>
+          <button data-s="2" role="tab">③ 老師位</button>
+          <button data-s="3" role="tab">④ 指揮台</button>
+        </div>
+      </div>
+      <div>
+        <article class="panel" data-p="0">
+          <div class="yr">2005–2007</div>
+          <h3>協理首席<small class="en">Associate Concertmaster</small></h3>
+          <div class="where">美國 謝拉維斯塔交響樂團 Sierra Vista Symphony Orchestra</div>
+          <p>旅美求學期間坐上第一譜架。協理首席要做的，是在首席旁邊把整個聲部「接住」：弓在哪裡起、句子在哪裡收，首席一個眼神，後面十幾把琴要同一口氣跟上。</p>
+        </article>
+        <article class="panel" data-p="1" hidden>
+          <div class="yr">2012–2019</div>
+          <h3>首席<small class="en">Concertmaster</small></h3>
+          <div class="where">藝曲愛樂管弦樂團 Art Concert Orchestra（台南）</div>
+          <p>返台後受邀擔任首席，一坐七年，樂團定期舉辦音樂會。這支樂團 2012 年 4 月立案，由南臺灣各地音樂老師組成，隔年就進了臺南藝術節「城市舞臺」，在孔廟、億載金城這些古蹟裡演出。七年，夠他看清一支樂團怎麼從無到有：人怎麼找、聲部怎麼分、曲目怎麼挑。</p>
+        </article>
+        <article class="panel" data-p="2" hidden>
+          <div class="yr">現在</div>
+          <h3>排練室裡的「老師位」</h3>
+          <div class="where">中信金融管理學院・中信樂團・大宸室內樂團・龍門樂集 LSO・博森</div>
+          <p>現在他常坐的，是排練室最前面那張面對孩子的椅子：中信金融管理學院專任助理教授、中信室內樂團／中信樂團師資、大宸室內樂團指導教授、龍門樂集青少年樂團小提琴主修師資；2020 年起在博森國際外語藝術學院開設兒童少年室內樂團。</p>
+        </article>
+        <article class="panel" data-p="3" hidden>
+          <div class="yr">下一步</div>
+          <h3>指揮台<small class="en">The Podium</small></h3>
+          <div class="where">他的志向：成立自己的樂團，成為一位指揮</div>
+          <p>從首席到指揮，不是轉行，是把同一件事往前一步。首席本來就在替整個聲部判斷句法、統一弓法；指揮只是把判斷的範圍，從弦樂擴大到整個編制。這張椅子還空著，<span class="nw">等的是第一支樂團。</span></p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec journey" id="journey">
+  <div class="wrap split">
+    <figure class="figure rv">
+      <img src="images/IMG-004.webp" width="1200" height="800" alt="插畫：亞利桑那索諾蘭沙漠黃昏，巨人柱仙人掌與一只琴盒" loading="lazy">
+      <figcaption>插畫示意｜他完成博士學位的美國西南部</figcaption>
+    </figure>
+    <div>
+      <div class="eyebrow rv">Route</div>
+      <h2 class="rv">從台南出發，<br><span class="nw">繞過美國西南部，</span><br><span class="nw">再走回台南。</span></h2>
+      <ul class="tl rv">
+        <li><b>美國 田納西大學</b><span>音樂碩士 M.M.（The University of Tennessee）</span></li>
+        <li><b>2005–2007｜謝拉維斯塔交響樂團</b><span>旅美期間擔任協理首席，<span class="nw">坐在第一譜架</span></span></li>
+        <li><b>2013｜美國 亞利桑那大學</b><span>音樂藝術博士 D.M.A.；論文委員會 2013 年 4 月 12 日簽核通過</span></li>
+        <li><b>2012–2019｜藝曲愛樂管弦樂團</b><span>返台後受邀擔任首席，整整七年</span></li>
+        <li><b>現在｜台南</b><span>中信金融管理學院專任助理教授，帶室內樂團、青少年樂團與兒少室內樂團</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec thesis" id="thesis">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow rv">D.M.A. Document</div>
+      <h2 class="rv">他的博士論文，<br><span class="nw">寫的是一位台灣作曲家。</span></h2>
+      <p class="lede rv">在亞利桑那大學，他沒有挑一首人人都拉過的西方經典，而是研究台灣作曲家<b class="gold">潘皇龍</b>的大提琴協奏曲（1996/97），以及它改編成中提琴版本後的聲響。論文裡一整章在談「東方元素」——這是他後來一直說要「東西方融合」的源頭。</p>
+      <div class="title-card rv">
+        <div class="en">Sonic Imagery in the Viola Arrangement of Hwang-Long Pan’s Concerto for Violoncello and Chamber Orchestra (1996/97)</div>
+        <div class="meta">Shang-Ju Yang｜D.M.A. Document, The University of Arizona, 2013<br>指導教授 Dr. Janet Sturman；委員 Hong-Mei Xiao、Carrol McLaughlin、Thomas Patterson</div>
+      </div>
+    </div>
+    <div>
+      <figure class="figure rv">
+        <img src="images/IMG-003.webp" width="1200" height="800" alt="插畫：中提琴與琵琶、古箏、笛簫並置在樂譜上，背景是水墨陰陽圖" loading="lazy">
+        <figcaption>插畫示意｜中提琴遇上琵琶、古箏、笛與簫</figcaption>
+      </figure>
+      <div class="toc rv">
+        <div><b>對稱設計</b><span>西方作曲與潘皇龍的對稱結構</span></div>
+        <div><b>拱形結構</b><span>大宇宙中的小宇宙</span></div>
+        <div><b>道・陰陽</b><span>東方哲學怎麼進到樂譜</span></div>
+        <div><b>琵琶與古箏</b><span>彈撥樂器對弦樂寫法的影響</span></div>
+        <div><b>笛與簫</b><span>吹管樂器的線條與氣息</span></div>
+        <div><b>骨與肉</b><span>旋律骨幹與裝飾的關係</span></div>
+      </div>
+      <details class="more rv">
+        <summary>這跟他現在做的事有什麼關係？</summary>
+        <div>論文還談了傳統中國的「支聲音樂」（同一條旋律、各聲部各自加花），這正是帶弦樂團時最難的地方：每個人都有自己的聲音，又要變成同一首歌。他後來說想用東方樂器的元素做創作，並不是一時興起，這份論文 2013 年就寫好了。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="room" style="background:var(--navy)">
+  <div class="wrap">
+    <div class="eyebrow rv">The Rehearsal Room</div>
+    <h2 class="rv">現在，他最常待的地方<br><span class="nw">是排練室。</span></h2>
+    <p class="lede rv">從大學室內樂團到國小的兒少室內樂團，他同時帶好幾支年齡層完全不同的樂團。共通點只有一個：把一群各拉各的人，練成能一起呼吸的整體。</p>
+    <div class="rooms">
+      <div class="room big rv">
+        <img src="images/P-03.webp" width="900" height="493" alt="楊尚儒手持大提琴與畢業生合影，背景是中信金融管理學院看板" loading="lazy">
+        <div class="tx"><div class="k">CTBC BUSINESS SCHOOL</div><h3>中信金融管理學院<br>專任助理教授</h3><p>學校樂團網站的師資頁寫著他「現任中信金融管理學院中信室內樂團專任助理教授」，英文介紹稱他是一位投入的中提琴老師與教練。照片是他在畢業典禮上與學生合影。</p></div>
+      </div>
+      <div class="room rv"><div class="k">ENSEMBLE</div><h3>中信室內樂團／中信樂團</h3><p>擔任師資，帶大學生在學業之外，把室內樂與樂團合奏練起來。</p></div>
+      <div class="room rv"><div class="k">LSO</div><h3>龍門樂集青少年樂團</h3><p>小提琴主修師資。樂團官網的團員頁上，有好幾位團員的主修欄寫著<span class="nw">「楊尚儒老師」。</span></p></div>
+      <div class="room rv"><div class="k">ENSEMBLE</div><h3>大宸室內樂團</h3><p>指導教授。2020 年帶出的<span class="nw">「尚宸豐雅隊」</span>，拿下大台南國際音樂大賽國小齊奏四人團體組優等第二名。</p></div>
+      <div class="room rv"><div class="k">SINCE 2020</div><h3>博森兒童少年室內樂團</h3><p>2020 年起在博森國際外語藝術學院開設，帶孩子從人生第一次合奏開始練。</p></div>
+    </div>
+    <div class="photo-row">
+      <figure class="figure rv">
+        <img src="images/IMG-002.webp" width="1200" height="800" alt="插畫：孩子們在木造排練室裡合奏小提琴、中提琴與大提琴" loading="lazy">
+        <figcaption>插畫示意｜兒少室內樂團的排練時光</figcaption>
+      </figure>
+      <div class="room rv" style="display:flex;flex-direction:column;justify-content:center">
+        <div class="k">ALSO</div>
+        <h3>各大音樂比賽評審</h3>
+        <p>他也經常受邀擔任各大音樂比賽評審。坐過評審席的人，最清楚孩子在台上那幾分鐘需要什麼準備：音準、節奏，以及練出來的專注力。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec city" id="city">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow rv">On the City Stage</div>
+      <h2 class="rv">他當首席的那幾年，<br><span class="nw">樂團把古蹟當舞台。</span></h2>
+      <p class="lede rv">藝曲愛樂管弦樂團由南臺灣各地音樂老師組成，<span class="nw">2012 年 4 月</span>才立案，隔年就進了臺南藝術節。以下是公開報導裡查得到的樂團演出：</p>
+      <div class="rv">
+        <div class="gig"><b>2013.05.04</b><span>臺南藝術節「城市舞臺」古蹟巡禮・孔廟</span></div>
+        <div class="gig"><b>2013.05.11</b><span>同系列・億載金城</span></div>
+        <div class="gig"><b>2013.05.12</b><span>同系列・巴克禮紀念公園</span></div>
+        <div class="gig"><b>2015.12</b><span>B16 臺南文創園區聖誕點燈，擔任開場演出</span></div>
+      </div>
+      <p class="note rv">說明：以上是樂團的演出紀錄；報導沒有逐場列出團員名單，本頁不寫他本人每一場都在台上。</p>
+    </div>
+    <figure class="figure rv">
+      <img src="images/IMG-006.webp" width="1200" height="800" alt="插畫：黃昏時臺南孔廟庭院裡的戶外弦樂音樂會" loading="lazy">
+      <figcaption>插畫示意｜古蹟裡的戶外音樂會</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec students" id="students">
+  <div class="wrap">
+    <div class="eyebrow rv">Results</div>
+    <h2 class="rv">譜架上的成績單：<br><span class="nw">他教出來的學生與團隊。</span></h2>
+    <p class="lede rv">名次不是目的，但很誠實地說明了訓練的密度。<br>以下來自公開資料與龍門樂集官網團員頁；學生多未成年，本頁不列姓名。</p>
+    <div class="board">
+      <div class="award rv"><div class="y">107 學年</div><div class="who">龍門樂集青少年樂團</div><div class="what">全國學生音樂比賽 弦樂合奏 國中團體&nbsp;B&nbsp;組</div><span class="res">優等</span></div>
+      <div class="award rv"><div class="y">108 學年</div><div class="who">龍門樂集青少年樂團</div><div class="what">全國學生音樂比賽 弦樂合奏 國中團體&nbsp;B&nbsp;組</div><span class="res">優等</span></div>
+      <div class="award top rv"><div class="y">109 學年</div><div class="who">龍門樂集青少年樂團</div><div class="what">全國學生音樂比賽 弦樂合奏 國中團體&nbsp;B&nbsp;組</div><span class="res">特優</span></div>
+      <div class="award rv"><div class="y">2020</div><div class="who">大宸室內樂團「尚宸豐雅隊」</div><div class="what">大台南國際音樂大賽 國小齊奏四人團體組</div><span class="res">優等第二名</span></div>
+      <div class="award top rv"><div class="y">2021</div><div class="who">主修學生</div><div class="what">亞洲盃國際音樂大賽 小提琴類 少年組</div><span class="res">第一名</span></div>
+      <div class="award top rv"><div class="y">2022</div><div class="who">主修學生</div><div class="what">衛武營全國音樂大賽 小提琴 國中組</div><span class="res">第一名</span></div>
+      <div class="award top rv"><div class="y">2023</div><div class="who">兩位主修學生</div><div class="what">福爾摩沙音樂大賽 小提琴獨奏</div><span class="res">各得特優第一名</span></div>
+      <div class="award top rv"><div class="y">2023</div><div class="who">主修學生</div><div class="what">衛武營全國音樂大賽 小提琴四人齊奏 國小高年級組</div><span class="res">優等第一名</span></div>
+      <div class="award rv"><div class="y">2023</div><div class="who">主修學生</div><div class="what">台南市音樂比賽 小提琴 國小音樂班組</div><span class="res">第四名</span></div>
+      <div class="award rv"><div class="y">2024</div><div class="who">主修學生</div><div class="what">全國學生音樂比賽（決賽）小提琴 國中&nbsp;B&nbsp;組</div><span class="res">第六名</span></div>
+    </div>
+    <div class="split">
+      <figure class="figure rv">
+        <img src="images/P-04.webp" width="880" height="542" alt="楊尚儒穿紅色上衣，與手拿獎狀和獎盃的學生在比賽會場合影" loading="lazy">
+        <figcaption>賽後，學生拿著自己贏來的獎盃</figcaption>
+      </figure>
+      <div class="rv">
+        <h3 style="font-size:28px">不是只教「拉得對」</h3>
+        <p class="lede" style="margin-top:10px">他希望教出會獨立思考、敢把自己的音樂想法<span class="nw">說出來的孩子。</span>龍門樂集另有多位團員<span class="nw">多次取得全國決賽參賽資格。</span></p>
+        <div class="counter-line">
+          <div><b><span data-count="10">10</span> 筆</b><span>本頁收錄的公開獲獎紀錄</span></div>
+          <div><b><span data-count="3">3</span> 位</b><span>LSO 團員頁註明<br>主修楊尚儒老師</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec credo" id="credo">
+  <div class="wrap split">
+    <figure class="figure rv">
+      <img src="images/P-02.webp" width="820" height="808" alt="楊尚儒拉小提琴的近照" loading="lazy">
+    </figure>
+    <div>
+      <div class="eyebrow rv" style="color:#f0c977">Credo</div>
+      <blockquote class="big rv"><span class="nw">音樂不該是滿足</span><span class="nw">家長虛榮心的產物，</span><span class="nw">她應該是一個</span><span class="nw">純粹的『美』。</span></blockquote>
+      <cite class="rv">楊尚儒｜Bosen 專訪</cite>
+      <div class="small-q rv">
+        <p>「小提琴初學很難，要訓練好音感及節奏，準備期很長，這時就會需要孩子有良好的專注力。」</p>
+        <p>「自己去感受任何事物帶來的好與壞，沒有絕對的答案，不用怕出錯，不用怕踏出去。」</p>
+        <p>「我們應該傳承幾世紀以來的心靈活動——從音樂裡得到感動，讓音樂在孩子需要時可以療癒他，強壯他。」</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec lineage" id="lineage">
+  <div class="wrap">
+    <div class="eyebrow rv">Lineage</div>
+    <h2 class="rv">一路教過他的八位老師</h2>
+    <div class="tree rv">
+      <span>顏丁科</span><span>張文賢</span><span>陳宗成</span><span>William Goodwin</span><span>Mark Zelmanovich</span><span class="key">Hong Mei Xiao</span><span>Yuko Suzuki</span><span>Hiroko Masaoka</span>
+    </div>
+    <p class="tree-note rv">名單依中信金融管理學院樂團師資頁。亮色標示的 Hong Mei Xiao 也是他博士論文的審查委員，他在論文致謝第一句就謝謝她「多年的出色教學」。</p>
+  </div>
+</section>
+
+<section class="sec services" id="services">
+  <div class="wrap">
+    <div class="eyebrow rv">Invite Him</div>
+    <h2 class="rv">可以邀請他做的事</h2>
+    <p class="lede rv">形式與規模都可以談，方向很一致：把一群人變成一個能一起演奏的整體。</p>
+    <div class="svc">
+      <div class="rv"><div class="no">NO. 01</div><h3>樂團與室內樂的組建、訓練</h3><p>學校弦樂團、機構常設樂團、青少年樂團、兒少室內樂團：從編制與選曲、分部訓練，到合奏與上台。</p></div>
+      <div class="rv"><div class="no">NO. 02</div><h3>小提琴・中提琴主修指導</h3><p>從初學的音感與節奏，到主修程度的曲目與比賽準備。</p></div>
+      <div class="rv"><div class="no">NO. 03</div><h3>比賽評審、講座</h3><p>音樂比賽評審；面向老師、家長或學生的講座，談訓練方向與怎麼陪孩子練琴。</p></div>
+      <div class="rv"><div class="no">NO. 04</div><h3>演出邀約</h3><p>小提琴／中提琴的獨奏與室內樂演出洽談。檔期、酬勞與合作形式請直接聯繫。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec vision" id="vision">
+  <div class="bg" role="img" aria-label="插畫：指揮台上攤開的空白總譜與一支指揮棒"></div>
+  <div class="wrap">
+    <div class="eyebrow rv">Next Movement</div>
+    <h2 class="rv">下一個樂章：<br><span class="nw">一支自己的樂團，</span><br><span class="nw">和一根指揮棒。</span></h2>
+    <p class="rv">他的志向說得很直接：成立自己的樂團，走上指揮台。而他想做的曲目，<span class="nw">不只在西方傳統裡。</span></p>
+    <div class="vq rv">
+      <p>「東西方的樂器各有長處……這樣的融合給我帶來很多未來可能創作上面的啟發。」</p>
+      <p>「中華傳統音樂是屬於我們的寶藏，這個部分可以開發成很好的一種音樂元素，特別在音樂創作上面。」</p>
+      <cite>2025 年 4 月，於臺南文化中心觀賞一場中西樂器合奏的演出後受訪</cite>
+    </div>
+    <div class="blank-prog rv">
+      <h3>待寫的第一場節目單</h3>
+      <ul>
+        <li><span>樂團名稱</span><em>還沒取</em></li>
+        <li><span>第一首曲目</span><em>還沒定</em></li>
+        <li><span>團員名單</span><em>還空著</em></li>
+        <li><span>指揮</span><b>楊尚儒</b></li>
+      </ul>
+      <p style="margin-top:14px;font-size:17px;color:#4a4352">學校想成立弦樂團、機構想辦常設樂團、地方想培養自己的青少年樂團？這幾格，可以一起填。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec coda" id="coda">
+  <div class="wrap">
+    <div class="eyebrow rv">Coda</div>
+    <h2 class="rv">邀約洽談</h2>
+    <p class="lede rv">樂團組建與訓練、師資駐點、主修指導、比賽評審、講座、演出：說明貴單位的狀況、編制與希望的時間，直接來訊就好。</p>
+    <div style="margin-top:26px" class="rv"><a class="btn solid" href="https://www.facebook.com/yangfengju" target="_blank" rel="noopener">透過 Facebook 來訊 ↗</a></div>
+    <div class="contact">
+      <div class="rv"><b>FACEBOOK</b><span>facebook.com/yangfengju</span></div>
+      <div class="rv"><b>NETWORK</b><span>BNI 大台南南區・真鑽分會</span></div>
+      <div class="rv"><b>BASED IN</b><span>台南 Tainan, Taiwan</span></div>
+    </div>
+    <p class="note rv">目前公開的線上聯絡管道只有 Facebook；電子信箱與電話等本人提供後再補，本頁不列任何未經確認的號碼或地址。如果你也在 BNI 真鑽分會，當面把需求說清楚最快。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <h2>資料來源</h2>
+      <p>中信金融管理學院樂團網站師資頁（學歷、經歷、師承）・亞利桑那大學博士論文（2013，hdl.handle.net/10150/294020）・龍門樂集青少年樂團官網團員頁・臺南藝術節與臺南文創園區相關報導・Bosen 專訪・2025 年 4 月電視新聞受訪片段・本頁前一版內容。詳細查證過程見隨附研究檔 research/research.md。</p>
+      <p>真實照片：開場形象照、拉琴照、畢業典禮合影、賽後合影；其餘為 AI 生成插畫，已在圖說標示「插畫示意」。</p>
+    </div>
+    <div>
+      <h2>出品</h2>
+      <p>出品人 大樹教練<br>本網頁由 Muse 製作</p>
+      <p>友善連結<br><a href="https://event.bymyway.com/curated/rongtree/">榮樹下</a>・<a href="https://event.bymyway.com/curated/skyteam/">顧問師天團・人才軍火庫</a></p>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到頂端">↑ 回到頂端</button>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* 座位圖：用程式畫出半圓形樂團座位 */
+  var g = document.getElementById('seats'), ns='http://www.w3.org/2000/svg';
+  var cx=400, cy=392;
+  [[95,7],[150,11],[205,15],[260,19],[315,23]].forEach(function(row,ri){
+    var r=row[0], n=row[1];
+    for(var i=0;i<n;i++){
+      var a=Math.PI*(0.06+0.88*i/(n-1));
+      var x=cx-Math.cos(a)*r*1.45, y=cy-Math.sin(a)*r;
+      var c=document.createElementNS(ns,'circle');
+      c.setAttribute('cx',x.toFixed(1)); c.setAttribute('cy',y.toFixed(1)); c.setAttribute('r', ri>2?7:8);
+      c.setAttribute('class','seat'+(a<Math.PI*0.32 && ri<3?' v1':''));
+      g.appendChild(c);
+    }
+  });
+
+  var stops=[].slice.call(document.querySelectorAll('.chart .stop'));
+  var tabs=[].slice.call(document.querySelectorAll('.tabs button'));
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  function show(s){
+    s=String(s);
+    stops.forEach(function(e){e.classList.toggle('on',e.getAttribute('data-s')===s)});
+    tabs.forEach(function(e){e.classList.toggle('on',e.getAttribute('data-s')===s)});
+    panels.forEach(function(e){e.hidden = e.getAttribute('data-p')!==s});
+  }
+  stops.concat(tabs).forEach(function(e){
+    e.addEventListener('click',function(){show(e.getAttribute('data-s'))});
+    e.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();show(e.getAttribute('data-s'))}});
+  });
+  show(0);
+
+  /* 數字跳動 */
+  function animateNum(el){
+    var t=parseInt(el.getAttribute('data-count'),10);
+    if(reduce||isNaN(t)){el.textContent=t;return}
+    if(t>1000){el.textContent=t;return} var from=0, st=null, dur=1200;
+    function step(ts){ if(!st) st=ts; var p=Math.min((ts-st)/dur,1), e=1-Math.pow(1-p,3);
+      el.textContent=Math.round(from+(t-from)*e); if(p<1) requestAnimationFrame(step); else el.textContent=t; }
+    requestAnimationFrame(step);
+  }
+
+  /* 捲動進場＋數字 */
+  var items=[].slice.call(document.querySelectorAll('.rv, [data-count]'));
+  if('IntersectionObserver' in window && !reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){
+      if(en.isIntersecting){ var el=en.target;
+        if(el.hasAttribute('data-count')) animateNum(el); else el.classList.add('in');
+        io.unobserve(el);} })},{threshold:.12});
+    items.forEach(function(el){io.observe(el)});
+  } else { items.forEach(function(el){el.classList.add('in')}); }
+
+  /* 五線譜進度條＋回到頂端 */
+  var bar=document.getElementById('stBar'), note=document.getElementById('stNote'), top=document.getElementById('toTop');
+  function onScroll(){
+    var h=document.documentElement.scrollHeight-innerHeight, p=h>0?scrollY/h:0;
+    bar.style.width=(p*100)+'%'; note.style.left=(p*100)+'%';
+    note.style.top=(4+ (Math.round(p*16)%5)*4 - 4)+'px';
+    top.classList.toggle('show', scrollY>900);
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  top.addEventListener('click',function(){scrollTo({top:0,behavior:reduce?'auto':'smooth'})});
+})();
+</script>
+</body>
+</html>
